@@ -80,7 +80,7 @@ Resume prompt (paste into a new Code session):
 ## Writing rules
 
 - Next step 1 must be doable as written, by someone who has read nothing else: name the file and the change, or give the exact command.
-- If the next action is the user's (a test, a decision, an approval), say so: "Ask the user …" or "Wait for the user to report …, then …". Never "the user does X" with nothing for the session to do.
+- If the next action is the user's (a test, a decision, an approval), say so: "Ask the user …" or "Wait for the user to report …, then …". Never "the user does X" with nothing for the session to do. A decision is the user's only when it is about money, privacy, scope or an outward-facing action; a technical choice (a setting, protocol, library or approach) is written as a step the session settles itself, with the recommended option, never "decide with the user".
 - Point to code by `path:line` or function name. Do not paste code; a short snippet (under 15 lines) only if it is the in-flight change itself.
 - Give every decision its reason, and every dead end what failed, so the next session doesn't retry it. Put a change that looks like a mistake but is intended (a disabled check, an odd workaround, a deleted test) under Don't undo, so the next session doesn't "fix" it.
 - A changed-file list says nothing about remote state. If an outside operation's result is unconfirmed, Next step 1 is to check it with its id, and to retry only if that check shows it did not happen.
